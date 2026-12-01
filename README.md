@@ -1,4 +1,4 @@
-# Hi, I'm Dr. Annie Ibrahim 👋
+# Hi, I'm Dr. Annie Ibrahim also known as Annie Ibrahim Rana 👋
 
 ### Fractional Chief Technology & AI Officer · Fractional CEO · Chief AI Architect
 **I turn AI, data, and software R&D into revenue—building products that ship, scale, and deliver measurable P&L impact.**
